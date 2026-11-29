@@ -18,9 +18,12 @@
 5. [Como instalar as dependências]
   
 6. [Variáveis de ambiente](#-variáveis-de-ambiente)
-7. [Como rodar o projeto localmente](#-como-rodar-o-projeto-localmente)
-8. [Estrutura de pastas](#-estrutura-de-pastas)
-9. [Problemas comuns](#-problemas-comuns)
+7. [Como rodar o projeto localmente]
+  dando o comando ntx expo start e, com o app baixado no celular, escanear o codigo QR que ira aparecer(ambos dispopsitivos terao que estar conectados a mesma rede
+8. [Estrutura de pastas]
+  
+9. [Problemas comuns]
+  Problemas ao tentar rodar o expo,  organizacao de pastas,
 
 ---
 
@@ -28,12 +31,8 @@
 
 [Descreva em 3 a 5 linhas: qual problema o app resolve, quem é o público e quais são as principais funcionalidades.]
 
-**Principais funcionalidades:**
-- [Funcionalidade 1]
-- [Funcionalidade 2]
-- [Funcionalidade que usa IA. Ex.: chatbot, geração de texto, reconhecimento de imagem]
 
----
+
 
 ## 🛠 Tecnologias utilizadas
 
