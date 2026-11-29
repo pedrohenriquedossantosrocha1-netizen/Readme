@@ -4,17 +4,7 @@
 
 **Disciplina:** Residencia Tecnologica | **Instituição:** Universidade Catolica de Brasilia | **Professor(a):*Gislene Santana* 
 
-**Integrantes:**
-- Pedro Henrique dos Santos - [RA/Matrícula]
-- Miguel Albuquerque - [RA/Matrícula]
-- Pedro  - [RA/Matrícula]
-- Pedro  Cardoso de Andrade- [RA/Matrícula]
-- Pedro  - [RA/Matrícula]
--   - [RA/Matrícula]
--   - [RA/Matrícula]
--   - [RA/Matrícula]
 
----
 
 ## 📑 Sumário
 
@@ -32,12 +22,12 @@
 
 ## 📖 Sobre o projeto
 
-[Descreva em 3 a 5 linhas: qual problema o app resolve, quem é o público e quais são as principais funcionalidades.]
+[O problema é  resolução das  dores de donos de Pets que, às vezes, não têm tempo e precisam de um acompanhamento de longo prazo para seus pets. ]
 
 **Principais funcionalidades:**
-- [Funcionalidade 1]
-- [Funcionalidade 2]
-- [Funcionalidade que usa IA. Ex.: chatbot, geração de texto, reconhecimento de imagem]
+- [Diversidade de tipos de atendimentos para Pets]
+- [Alertas de emergência caso tenha ocorrido algum imprevisto]
+- [Alerta comunitário : Ia que simula conversa com dono de Pet que perdeu seu animal]
 
 ---
 
@@ -45,10 +35,10 @@
 
 | Camada | Tecnologia |
 |---|---|
-| Front-end / App | [Ex.: React Native, Flutter, React] |
-| Back-end | [Ex.: Node.js + Express, Python + FastAPI] |
-| Banco de dados | [Ex.: PostgreSQL, MongoDB, Firebase] |
-| Inteligência Artificial | [Ex.: OpenAI API, Google Gemini, Anthropic Claude] |
+| Front-end / App | [React Native , Expo go , Typescript] |
+| Back-end | [Node.js ] |
+| Banco de dados | [MySQL] |
+| Inteligência Artificial | [Ex.:  Google Gemini,  Claude , Gpt] |
 
 ---
 
@@ -56,13 +46,12 @@
 
 Antes de começar, você precisa ter instalado:
 
-- [Git](https://git-scm.com/) (qualquer versão recente)
-- [Node.js](https://nodejs.org/) versão **[18 ou superior]** (inclui o npm)
-  - *Se o projeto for Python:* [Python](https://www.python.org/) **[3.10 ou superior]**
-  - *Se for Flutter:* [Flutter SDK](https://docs.flutter.dev/get-started/install)
-- Um editor de código, como o [VS Code](https://code.visualstudio.com/)
-- Para testar no celular: app **Expo Go** (Android/iOS) ou um emulador (Android Studio / Xcode) *[ajuste conforme o seu projeto]*
-- Uma **chave de API** do serviço de IA usado (veja a seção [Variáveis de ambiente](#-variáveis-de-ambiente))
+- [Git](Web) 
+- [Node.js](24.x) 
+ 
+- Um editor de código, como o [VS Code](versão mais atualizada)
+- Para testar no celular: app **Expo Go** (Android/iOS) 
+- Uma **OpenStreetMap** do serviço de IA usado (veja a seção [Variáveis de ambiente](#-variáveis-de-ambiente))
 
 Para conferir se está tudo instalado:
 
