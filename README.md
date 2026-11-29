@@ -1,28 +1,22 @@
 # 📱 App BBPatCare++
 
-> Aplicativo de extencao do Banco do brasil focado em pets
 
-**Disciplina:** Residencia Tecnologica | **Instituição:** Universidade Catolica de Brasilia | **Professor(a):*Gislene Santana* 
-
-**Integrantes:**
-- Pedro Henrique dos Santos - [RA/Matrícula]
-- Miguel Albuquerque - [RA/Matrícula]
-- Pedro  - [RA/Matrícula]
-- Pedro  Cardoso de Andrade- [RA/Matrícula]
-- Pedro  - [RA/Matrícula]
--   - [RA/Matrícula]
--   - [RA/Matrícula]
--   - [RA/Matrícula]
 
 ---
 
 ## 📑 Sumário
 
-1. [Sobre o projeto](#-sobre-o-projeto)
-2. [Tecnologias utilizadas](#-tecnologias-utilizadas)
-3. [Pré-requisitos](#-pré-requisitos)
-4. [Como clonar o projeto](#-como-clonar-o-projeto)
-5. [Como instalar as dependências](#-como-instalar-as-dependências)
+1. [Sobre o projeto]
+  Aplicativo de extencao do Banco do brasil focado em pets
+
+2. [Tecnologias utilizadas]
+  SpringBoot, React Native, ExpoGo, Github, VSCode
+3. [Pré-requisitos]
+  conhecimento em Java, JavaScript, TypeScript, Html, Css, Git
+4.  [Como clonar o projeto]
+  no terminal(ctrl + `) digite git clone [link do repositorio git]
+5. [Como instalar as dependências]
+  
 6. [Variáveis de ambiente](#-variáveis-de-ambiente)
 7. [Como rodar o projeto localmente](#-como-rodar-o-projeto-localmente)
 8. [Estrutura de pastas](#-estrutura-de-pastas)
